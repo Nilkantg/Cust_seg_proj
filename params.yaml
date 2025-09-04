@@ -1,0 +1,11 @@
+# params.yaml
+umap:
+  n_neighbors: 300
+  min_dist: 0.001
+  n_components: 7
+  random_state: 369
+
+kmeans:
+  n_clusters: 3
+  random_state: 369
+  n_init: 'auto'
